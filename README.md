@@ -1,6 +1,3 @@
-# Recommander_System_For_Given_Job_Description
-from data set recommend or short top 10 person for the job from given budget or from the given skills.
-
 Talent Recommender – Dataslush Assessment
 
 Overview
@@ -66,3 +63,5 @@ Troubleshooting
 - SSL or firewall blocks when downloading models: try a different network or pre-download the model via
   .\.venv\Scripts\python.exe -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('all-MiniLM-L6-v2')"
 - If Streamlit shows nothing, ensure the URL matches the shown Local URL and the app process is running in the terminal.
+
+
